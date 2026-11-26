@@ -302,6 +302,8 @@ Afișează un rezumat zilnic al prezenței: pentru fiecare dată, câți elevi a
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1**

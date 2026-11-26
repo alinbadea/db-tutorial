@@ -254,6 +254,8 @@ Gândește-te la stocarea `DaysOverdue` (data de azi minus `DueDate`) ca o coloa
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1:** Același ISBN identifică același titlu intelectual („Clean Code” de Robert Martin), dar edituri diferite au tipărit ediții fizice diferite. `BookID` B2 și B4 sunt două exemplare fizice diferite ale aceluiași titlu, publicate de edituri diferite. Aceasta este diferența dintre un *titlu* și o *carte* (exemplar fizic).

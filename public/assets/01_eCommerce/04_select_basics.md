@@ -405,6 +405,8 @@ Afișează numele complet, data nașterii și **vârsta exactă** (în ani împl
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 1. `SELECT Denumire, Pret FROM Produse WHERE IdCategorie = 2;`

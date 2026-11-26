@@ -296,6 +296,8 @@ Afișează fiecare combinație elev-materie din `Classes`, împreună cu cel mai
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1**

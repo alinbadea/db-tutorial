@@ -234,6 +234,8 @@ Să presupunem că școala cere să se înregistreze faptul că un anumit profes
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1:** „Mathematics” apare de mai multe ori pentru că a fost urmată de mai mulți elevi, în mai multe zile. Aceasta este anomalia de actualizare: schimbarea creditelor de la 4 la 5 necesită actualizarea fiecărui rând în care apare Mathematics — iar dacă se ratează chiar și un singur rând, datele devin inconsecvente.

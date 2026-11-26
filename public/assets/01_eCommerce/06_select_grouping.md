@@ -402,6 +402,8 @@ Găsește toți clienții care au plasat comenzi în cel puțin 2 luni diferite.
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1**

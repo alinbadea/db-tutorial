@@ -262,6 +262,8 @@ Un coleg sugerează adăugarea unei coloane `Oras` direct în tabelul `Comenzi`,
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1:** Anomalie de inserare. În tabelul UNF fiecare rând trebuie să aibă o comandă și un produs, deci o categorie care încă nu are produse nu poate fi stocată.

@@ -350,6 +350,8 @@ Afișează lista genurilor distincte din `Titles`, împreună cu numărul de tit
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 1. `SELECT Title, Genre FROM Titles WHERE Genre = 'Fiction' ORDER BY Title;`

@@ -341,6 +341,8 @@ Listează produsele care au fost cumpărate de clienți din **cel puțin două o
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1**

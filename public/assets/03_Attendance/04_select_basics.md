@@ -338,6 +338,8 @@ Afișează înscrierile din Fall 2024 ale elevilor dintr-o clasă care începe c
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 1. `SELECT FirstName + ' ' + LastName AS FullName, Email FROM Students WHERE Grade = '10B';`

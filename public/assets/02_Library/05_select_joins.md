@@ -298,6 +298,8 @@ Afișează toate cărțile care au fost împrumutate de mai multe ori. Afișeaz�
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1**

@@ -292,6 +292,8 @@ Pentru fiecare client care are împrumuturi nereturnate, afișează numele compl
 
 ---
 
+<div class="raspunsuri"></div>
+
 ## Răspunsuri
 
 **Exercițiul 1**

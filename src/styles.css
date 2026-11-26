@@ -2,3 +2,10 @@
 
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+/* Exercise answers stay in the worksheets but are hidden from students: the Markdown puts an empty
+   <div class="raspunsuri"></div> before "## Răspunsuri", and everything from there to the end is hidden. */
+.raspunsuri,
+.raspunsuri ~ * {
+  display: none;
+}
